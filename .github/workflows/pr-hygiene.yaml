@@ -1,0 +1,49 @@
+name: PR hygiene checks
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - main
+      - dev
+
+permissions:
+  contents: read
+
+env:
+  TOOLBOX: https://raw.githubusercontent.com/dannywillems/toolbox/main/pr-hygiene
+
+jobs:
+  pr-size:
+    name: PR size (<= 500 lines, warn at 300)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download script
+        run: |
+          curl -sSLO "$TOOLBOX/check-pr-size.sh"
+          chmod +x check-pr-size.sh
+      - name: Run check
+        run: ./check-pr-size.sh "${{ github.event.pull_request.base.sha }}"
+
+  commit-hygiene:
+    name: Commit hygiene (titles, fixups, bodies)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download scripts
+        run: |
+          curl -sSLO "$TOOLBOX/check-title-length.sh"
+          curl -sSLO "$TOOLBOX/check-no-fixup.sh"
+          curl -sSLO "$TOOLBOX/check-commit-body.sh"
+          chmod +x check-title-length.sh check-no-fixup.sh check-commit-body.sh
+      - name: Commit titles <= 80 chars
+        run: ./check-title-length.sh "${{ github.event.pull_request.base.sha }}"
+      - name: No fixup/squash/WIP commits
+        run: ./check-no-fixup.sh "${{ github.event.pull_request.base.sha }}"
+      - name: Body required for commits with 20+ lines
+        run: ./check-commit-body.sh "${{ github.event.pull_request.base.sha }}"
