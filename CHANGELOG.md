@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+
+### Dependencies
+
+- Bump @protobufjs/utf8 from 1.1.0 to 1.1.1 ([#5](https://github.com/dannywillems/cipherscan/pull/5))
 ### Infrastructure
 
 - Add Dependabot covering all dependency ecosystems, one PR per update,
