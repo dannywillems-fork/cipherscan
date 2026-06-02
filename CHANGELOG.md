@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+
+### Dependencies
+
+- Bump viem from 2.47.0 to 2.52.0 ([#25](https://github.com/dannywillems/cipherscan/pull/25))
 ### Infrastructure
 
 - Add Dependabot covering all dependency ecosystems, one PR per update,
