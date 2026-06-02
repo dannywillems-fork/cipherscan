@@ -27,12 +27,17 @@ jobs:
         dockerfile:
           - Dockerfile
           - server/api/Dockerfile
+          - docker/zebra/Dockerfile
     steps:
       - uses: actions/checkout@v4
-      - uses: hadolint/hadolint-action@v3.1.0
-        with:
-          dockerfile: ${{ matrix.dockerfile }}
-          config: .hadolint.yaml
+      - name: Install latest hadolint
+        run: |
+          curl -fsSL -o /usr/local/bin/hadolint \
+            https://github.com/hadolint/hadolint/releases/latest/download/hadolint-Linux-x86_64
+          chmod +x /usr/local/bin/hadolint
+          hadolint --version
+      - name: Lint ${{ matrix.dockerfile }}
+        run: hadolint --config .hadolint.yaml "${{ matrix.dockerfile }}"
 
   # ---------------------------------------------------------------------------
   # Build the application images (web + api). No push.
