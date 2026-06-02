@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Dependencies
 
+- Dockerize stack: Dockerfiles, compose (zebra/lightwalletd/web), hadolint, CI image builds ([#53](https://github.com/dannywillems/cipherscan/pull/53))
 - Remove swap feature and Solana integration; npm audit now clean ([#50](https://github.com/dannywillems/cipherscan/pull/50))
 - Migrate to Tailwind CSS v4 ([#49](https://github.com/dannywillems/cipherscan/pull/49))
 - Migrate chart tooltips to recharts 3 ([#46](https://github.com/dannywillems/cipherscan/pull/46))
