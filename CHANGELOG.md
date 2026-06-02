@@ -1,0 +1,29 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+### Infrastructure
+
+- Add Dependabot covering all dependency ecosystems, one PR per update,
+  targeting the `dev` branch ([e3e2acd], [493c297])
+- Add CI workflow building every component (Next.js, Express API, indexer,
+  zcash-decoder, Rust WASM, Python jobs) plus shellcheck ([e3e2acd])
+- Add security workflow (npm/cargo/pip audit, TruffleHog secret scan)
+  ([e3e2acd])
+- Add changelog and PR-hygiene enforcement workflows ([e3e2acd])
+- Add a self-documenting Makefile wrapping install/build/run/check/audit
+  ([e3e2acd])
+
+### Fixed
+
+- Harden `run-pattern-scanners.sh`: source `.env` safely instead of
+  `export $(cat .env | xargs)`, add `set -euo pipefail` and `cd ... || exit`
+  ([e3e2acd])
+
+<!-- Commit links -->
+[e3e2acd]: https://github.com/dannywillems/cipherscan/commit/e3e2acd
+[493c297]: https://github.com/dannywillems/cipherscan/commit/493c297
