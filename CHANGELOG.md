@@ -25,6 +25,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Bump react and @types/react ([#16](https://github.com/dannywillems/cipherscan/pull/16))
 - Bump geist from 1.7.0 to 1.7.2 ([#17](https://github.com/dannywillems/cipherscan/pull/17))
 - Bump helmet from 7.2.0 to 8.2.0 in /server/api ([#18](https://github.com/dannywillems/cipherscan/pull/18))
+- Bump zod from 4.3.6 to 4.4.3 ([#19](https://github.com/dannywillems/cipherscan/pull/19))
 ### Infrastructure
 
 - Add Dependabot covering all dependency ecosystems, one PR per update,
