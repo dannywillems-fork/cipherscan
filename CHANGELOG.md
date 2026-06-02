@@ -18,6 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Update psycopg2-binary requirement from >=2.9.9 to >=2.9.12 in /server/jobs ([#9](https://github.com/dannywillems/cipherscan/pull/9))
 - Bump actions/setup-python from 5 to 6 ([#10](https://github.com/dannywillems/cipherscan/pull/10))
 - Update scikit-learn requirement from >=1.3.0 to >=1.9.0 in /server/jobs ([#11](https://github.com/dannywillems/cipherscan/pull/11))
+- Bump autoprefixer from 10.4.21 to 10.5.0 ([#12](https://github.com/dannywillems/cipherscan/pull/12))
 ### Infrastructure
 
 - Add Dependabot covering all dependency ecosystems, one PR per update,
