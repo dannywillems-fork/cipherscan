@@ -39,7 +39,7 @@
     "tailwindcss": "^4.3.0",
     "topojson-client": "^3.1.0",
     "typescript": "^6.0.3",
-    "zcashname-sdk": "^0.7.2",
+    "zcashname-sdk": "^0.10.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
