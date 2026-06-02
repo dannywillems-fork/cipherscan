@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Dependencies
 
+- Migrate to Next.js 16 (ESLint CLI, --webpack, flat config) ([#35](https://github.com/dannywillems/cipherscan/pull/35))
 - Fix WASM build: bump zcash stack, drop wee_alloc, commit Cargo.lock ([#45](https://github.com/dannywillems/cipherscan/pull/45))
 - Fix zcash-decoder build under TypeScript 6 (moduleResolution) ([#44](https://github.com/dannywillems/cipherscan/pull/44))
 - Fix frontend CI: TS6 CSS decls, react-dom alignment, ESLint config ([#43](https://github.com/dannywillems/cipherscan/pull/43))
