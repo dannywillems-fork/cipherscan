@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Union-merge `CHANGELOG.md` via `.gitattributes` to avoid conflicts ([#30](https://github.com/dannywillems/cipherscan/pull/30))
 - Bump @protobufjs/utf8 from 1.1.0 to 1.1.1 ([#5](https://github.com/dannywillems/cipherscan/pull/5))
 - Bump protobufjs from 7.5.4 to 7.6.2 ([#4](https://github.com/dannywillems/cipherscan/pull/4))
+- Bump ws and viem ([#6](https://github.com/dannywillems/cipherscan/pull/6))
 ### Infrastructure
 
 - Add Dependabot covering all dependency ecosystems, one PR per update,
