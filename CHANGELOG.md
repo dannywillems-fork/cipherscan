@@ -21,6 +21,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Bump autoprefixer from 10.4.21 to 10.5.0 ([#12](https://github.com/dannywillems/cipherscan/pull/12))
 - Update numpy requirement from >=1.24.0 to >=2.4.6 in /server/jobs ([#13](https://github.com/dannywillems/cipherscan/pull/13))
 - Bump redis from 5.12.1 to 6.0.0 in /server/indexer ([#14](https://github.com/dannywillems/cipherscan/pull/14))
+- Bump typescript from 5.9.3 to 6.0.3 in /packages/zcash-decoder ([#15](https://github.com/dannywillems/cipherscan/pull/15))
 ### Infrastructure
 
 - Add Dependabot covering all dependency ecosystems, one PR per update,
