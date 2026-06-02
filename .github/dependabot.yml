@@ -82,3 +82,25 @@ updates:
     labels:
       - dependencies
       - ci
+
+  # ----- Docker: frontend image base (root Dockerfile) -----
+  - package-ecosystem: docker
+    directory: "/"
+    target-branch: dev
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    labels:
+      - dependencies
+      - docker
+
+  # ----- Docker: API backend image base -----
+  - package-ecosystem: docker
+    directory: "/server/api"
+    target-branch: dev
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    labels:
+      - dependencies
+      - docker
