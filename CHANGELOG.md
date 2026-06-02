@@ -31,6 +31,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Bump typescript from 5.9.3 to 6.0.3 ([#21](https://github.com/dannywillems/cipherscan/pull/21))
 - Bump redis from 5.12.1 to 6.0.0 in /server/api ([#22](https://github.com/dannywillems/cipherscan/pull/22))
 - Bump @grpc/grpc-js from 1.14.3 to 1.14.4 ([#23](https://github.com/dannywillems/cipherscan/pull/23))
+- Bump express from 4.22.2 to 5.2.1 in /server/api ([#24](https://github.com/dannywillems/cipherscan/pull/24))
 ### Infrastructure
 
 - Add Dependabot covering all dependency ecosystems, one PR per update,
