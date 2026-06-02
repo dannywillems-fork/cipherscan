@@ -19,6 +19,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Bump actions/setup-python from 5 to 6 ([#10](https://github.com/dannywillems/cipherscan/pull/10))
 - Update scikit-learn requirement from >=1.3.0 to >=1.9.0 in /server/jobs ([#11](https://github.com/dannywillems/cipherscan/pull/11))
 - Bump autoprefixer from 10.4.21 to 10.5.0 ([#12](https://github.com/dannywillems/cipherscan/pull/12))
+- Update numpy requirement from >=1.24.0 to >=2.4.6 in /server/jobs ([#13](https://github.com/dannywillems/cipherscan/pull/13))
 ### Infrastructure
 
 - Add Dependabot covering all dependency ecosystems, one PR per update,
