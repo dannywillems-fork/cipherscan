@@ -57,7 +57,7 @@ export default function NotFound() {
             PAGE_NOT_FOUND
           </h2>
           <p className="text-secondary text-base sm:text-lg max-w-lg mx-auto">
-            This page doesn't exist on the blockchain. It may have been shielded,
+            This page doesn&apos;t exist on the blockchain. It may have been shielded,
             or perhaps it never existed at all.
           </p>
         </div>

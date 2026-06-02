@@ -192,7 +192,7 @@ function PrivacyRisksContent() {
 
     try {
       // Build URL with filters and cursor
-      let url = usePostgresApiClient()
+      const url = usePostgresApiClient()
         ? `${getApiUrl()}/api/privacy/batch-risks`
         : `/api/privacy/batch-risks`;
 
