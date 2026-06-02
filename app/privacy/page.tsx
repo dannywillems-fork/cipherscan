@@ -667,7 +667,7 @@ export default function PrivacyPage() {
                       }}
                       labelStyle={{ color: chartColors.tooltipText, fontWeight: 'bold', marginBottom: '8px' }}
                       labelFormatter={(label) => formatDate(label)}
-                      formatter={(value: any, name: string) => {
+                      formatter={(value: any, name) => {
                         const color = name === 'shielded' ? 'var(--color-purple)' : chartColors.axis;
                         const displayName = name === 'shielded' ? 'Shielded' : 'Transparent';
                         return [
