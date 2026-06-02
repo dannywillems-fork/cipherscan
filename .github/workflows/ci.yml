@@ -36,10 +36,6 @@ jobs:
       - name: Install dependencies
         run: npm install --no-audit --no-fund
       - name: Lint
-        # The inherited project has no ESLint config yet, so `next lint`
-        # prompts interactively and fails. Report-only until ESLint is
-        # configured (tracked as a follow-up). Type-check + build still gate.
-        continue-on-error: true
         run: npm run lint
       - name: Type check
         run: npx tsc --noEmit
