@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Dependencies
 
 - Fix WASM build: bump zcash stack, drop wee_alloc, commit Cargo.lock ([#45](https://github.com/dannywillems/cipherscan/pull/45))
+- Fix zcash-decoder build under TypeScript 6 (moduleResolution) ([#44](https://github.com/dannywillems/cipherscan/pull/44))
 - Gitignore and untrack committed `node_modules` ([#34](https://github.com/dannywillems/cipherscan/pull/34))
 - Union-merge `CHANGELOG.md` via `.gitattributes` to avoid conflicts ([#30](https://github.com/dannywillems/cipherscan/pull/30))
 - Bump @protobufjs/utf8 from 1.1.0 to 1.1.1 ([#5](https://github.com/dannywillems/cipherscan/pull/5))
