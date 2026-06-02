@@ -9,6 +9,7 @@ updates:
   # ----- npm: Next.js frontend (repo root) -----
   - package-ecosystem: npm
     directory: "/"
+    target-branch: dev
     schedule:
       interval: weekly
     open-pull-requests-limit: 10
@@ -24,6 +25,7 @@ updates:
   # ----- npm: Express API backend -----
   - package-ecosystem: npm
     directory: "/server/api"
+    target-branch: dev
     schedule:
       interval: weekly
     open-pull-requests-limit: 10
@@ -39,6 +41,7 @@ updates:
   # ----- npm: indexer -----
   - package-ecosystem: npm
     directory: "/server/indexer"
+    target-branch: dev
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
@@ -49,6 +52,7 @@ updates:
   # ----- npm: zcash-decoder package -----
   - package-ecosystem: npm
     directory: "/packages/zcash-decoder"
+    target-branch: dev
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
@@ -59,6 +63,7 @@ updates:
   # ----- Cargo: Rust WASM module -----
   - package-ecosystem: cargo
     directory: "/wasm"
+    target-branch: dev
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
@@ -69,6 +74,7 @@ updates:
   # ----- pip: Python ML jobs -----
   - package-ecosystem: pip
     directory: "/server/jobs"
+    target-branch: dev
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
@@ -79,6 +85,7 @@ updates:
   # ----- GitHub Actions used by the workflows below -----
   - package-ecosystem: github-actions
     directory: "/"
+    target-branch: dev
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
