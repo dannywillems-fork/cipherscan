@@ -113,11 +113,6 @@ jobs:
   wasm:
     name: WASM (Rust)
     runs-on: ubuntu-latest
-    # Report-only: orchard 0.11.0 pulls core2 ^0.3, whose only releases are
-    # all yanked on crates.io, so a fresh resolve fails and there is no
-    # committed Cargo.lock to pin a working set. Tracked as a follow-up
-    # (bump orchard past 0.11.0 and commit Cargo.lock).
-    continue-on-error: true
     defaults:
       run:
         working-directory: wasm
