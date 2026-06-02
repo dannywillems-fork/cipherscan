@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Bump protobufjs from 7.5.4 to 7.6.2 ([#4](https://github.com/dannywillems/cipherscan/pull/4))
 - Bump ws and viem ([#6](https://github.com/dannywillems/cipherscan/pull/6))
 - Bump actions/setup-node from 4 to 6 ([#7](https://github.com/dannywillems/cipherscan/pull/7))
+- Bump actions/checkout from 4 to 6 ([#8](https://github.com/dannywillems/cipherscan/pull/8))
 ### Infrastructure
 
 - Add Dependabot covering all dependency ecosystems, one PR per update,
