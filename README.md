@@ -5,7 +5,7 @@
 <h1 align="center">CipherScan</h1>
 
 <p align="center">
-  <strong>⚡ The Privacy-First Zcash Blockchain Explorer</strong>
+  <strong>The Privacy-First Zcash Blockchain Explorer</strong>
 </p>
 
 <p align="center">
@@ -24,23 +24,23 @@
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
 - [About](#-about)
 - [Features](#-features)
 - [Live Demo](#-live-demo)
 - [Quick Start](#-quick-start)
-- [Tech Stack](#️-tech-stack)
+- [Tech Stack](#-tech-stack)
 - [Public Infrastructure](#-public-infrastructure)
 - [API Documentation](#-api-documentation)
-- [Configuration](#️-configuration)
+- [Configuration](#-configuration)
 - [Contributing](#-contributing)
 - [Support the Project](#-support-the-project)
 - [License](#-license)
 
 ---
 
-## 🎯 About
+## About
 
 CipherScan is a blockchain explorer for Zcash that makes privacy technology accessible to everyone. No jargon, no confusion — just clear, simple explanations of what's happening on-chain.
 
@@ -48,9 +48,9 @@ CipherScan is a blockchain explorer for Zcash that makes privacy technology acce
 
 ---
 
-## ✨ Features
+## Features
 
-### 🔍 Core Explorer
+### Core Explorer
 | Feature | Description |
 |---------|-------------|
 | **Search** | Find addresses, transactions, and blocks instantly |
@@ -59,7 +59,7 @@ CipherScan is a blockchain explorer for Zcash that makes privacy technology acce
 | **Mempool Viewer** | Real-time pending transactions |
 | **Live Updates** | WebSocket for real-time block notifications |
 
-### 🛡️ Privacy Tools
+### Privacy Tools
 | Feature | Description |
 |---------|-------------|
 | **Privacy Dashboard** | Real-time shielded adoption metrics |
@@ -67,13 +67,13 @@ CipherScan is a blockchain explorer for Zcash that makes privacy technology acce
 | **Privacy Risks** | Round-trip transaction linkability detection |
 | **100% Private** | Viewing keys never leave your browser |
 
-### 🔗 Cross-Chain
+### Cross-Chain
 | Feature | Description |
 |---------|-------------|
 | **ZEC Flows** | Real-time cross-chain swaps via NEAR Intents |
 | **Inflows/Outflows** | Track ZEC moving to/from BTC, ETH, SOL + 15 chains |
 
-### 📚 Education & UX
+### Education & UX
 | Feature | Description |
 |---------|-------------|
 | **Learn Zcash** | Comprehensive guide to addresses, viewing keys, wallets |
@@ -81,7 +81,7 @@ CipherScan is a blockchain explorer for Zcash that makes privacy technology acce
 | **Light/Dark Mode** | Theme toggle with system preference support |
 | **Mobile Responsive** | Full mobile support |
 
-### 🔧 Developer Tools
+### Developer Tools
 | Feature | Description |
 |---------|-------------|
 | **API Documentation** | Interactive REST API docs at `/docs` |
@@ -89,7 +89,7 @@ CipherScan is a blockchain explorer for Zcash that makes privacy technology acce
 
 ---
 
-## 🌐 Live Demo
+## Live Demo
 
 | Network | URL |
 |---------|-----|
@@ -98,7 +98,7 @@ CipherScan is a blockchain explorer for Zcash that makes privacy technology acce
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -131,7 +131,7 @@ npm start
 
 ---
 
-## 🏗️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -144,7 +144,7 @@ npm start
 
 ---
 
-## 🔌 Public Infrastructure
+## Public Infrastructure
 
 CipherScan provides **free public infrastructure** for Zcash developers:
 
@@ -164,7 +164,7 @@ CipherScan provides **free public infrastructure** for Zcash developers:
 
 ---
 
-## 📖 API Documentation
+## API Documentation
 
 Full interactive documentation available at [cipherscan.app/docs](https://cipherscan.app/docs)
 
@@ -192,7 +192,7 @@ print(f"Pending transactions: {response.json()['count']}")
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 The app works out of the box with public endpoints. For custom Zcash node:
 
@@ -205,7 +205,7 @@ ZCASH_RPC_PASSWORD=your_password
 
 ---
 
-## 📋 Roadmap
+## Roadmap
 
 See [GitHub Issues](https://github.com/Kenbak/cipherscan/issues) for upcoming features and improvements.
 
@@ -213,7 +213,7 @@ See [GitHub Issues](https://github.com/Kenbak/cipherscan/issues) for upcoming fe
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Here's how you can help:
 
@@ -232,7 +232,7 @@ Contributions are welcome! Here's how you can help:
 
 ---
 
-## ☕ Support the Project
+## Support the Project
 
 CipherScan is free, source-available, and community-driven. If you find it useful, consider supporting development:
 
@@ -242,7 +242,7 @@ CipherScan is free, source-available, and community-driven. If you find it usefu
 u1fh3kwyl9hq9q907rx9j8mdy2r7gz4xh0y4yt63dxykk2856gr0238vxsegemyfu8s5a77ycq72tcnzkxa75ykjtcn6wp2w9rtuu3ssdzpe2fyghl8wlk3vh6f67304xe4lrxtvywtudy5t434zc07u6mh27ekufx7ssr55l8875z7f4k76c3tk23s3jzf8rxdlkequlta8lwsv09gxm
 ```
 
-> 🛡️ This is a **Unified Address** — your donation is private and encrypted.
+> This is a **Unified Address** — your donation is private and encrypted.
 
 Your support helps us:
 - Keep the infrastructure running 24/7
@@ -251,7 +251,7 @@ Your support helps us:
 
 ---
 
-## 🔐 Privacy Principles
+## Privacy Principles
 
 CipherScan is built with **privacy-first** principles:
 
@@ -265,18 +265,18 @@ CipherScan is built with **privacy-first** principles:
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** with the **Commons Clause** restriction — see the [LICENSE](LICENSE) file for details.
 
 **What this means:**
-- ✅ You can view, fork, and modify the code
-- ✅ You must share your modifications under the same license
-- ❌ You cannot sell this software or offer it as a paid service
+- You can view, fork, and modify the code
+- You must share your modifications under the same license
+- You cannot sell this software or offer it as a paid service
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - [Zcash Foundation](https://zfnd.org/) — Zebra node
 - [Electric Coin Company](https://electriccoin.co/) — librustzcash
@@ -286,7 +286,7 @@ This project is licensed under the **GNU Affero General Public License v3.0 (AGP
 ---
 
 <p align="center">
-  <strong>Built with ⚡ for the Zcash community</strong>
+  <strong>Built with for the Zcash community</strong>
 </p>
 
 <p align="center">

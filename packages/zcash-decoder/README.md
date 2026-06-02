@@ -6,17 +6,17 @@
 
 ---
 
-## ✨ Features
+## Features
 
-- 🔐 **Client-side memo decryption** — Viewing keys stay in the browser
-- ⚡ **Batch compact block filtering** — 13x faster than sequential processing
-- 🧵 **Web Worker compatible** — Zero UI freeze during scans
-- 📦 **TypeScript native** — Full type safety
-- 🎯 **Production-ready** — Battle-tested on [CipherScan](https://cipherscan.app)
+- **Client-side memo decryption** — Viewing keys stay in the browser
+- **Batch compact block filtering** — 13x faster than sequential processing
+- **Web Worker compatible** — Zero UI freeze during scans
+- **TypeScript native** — Full type safety
+- **Production-ready** — Battle-tested on [CipherScan](https://cipherscan.app)
 
 ---
 
-## 📦 Installation
+## Installation
 
 ```bash
 npm install @cipherscan/zcash-decoder
@@ -24,7 +24,7 @@ npm install @cipherscan/zcash-decoder
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Decrypt a Transaction Memo
 
@@ -139,7 +139,7 @@ worker.onmessage = (e) => {
 
 ---
 
-## 📚 API Reference
+## API Reference
 
 ### `ZcashWASM.init()`
 
@@ -203,7 +203,7 @@ type ViewingKeyType = 'ufvk-mainnet' | 'ufvk-testnet' | 'unknown';
 
 ---
 
-## 🔒 Security
+## Security
 
 - **Client-side only**: Viewing keys are processed entirely in the browser's WASM sandbox
 - **No server communication**: Sensitive data never leaves the client
@@ -212,7 +212,7 @@ type ViewingKeyType = 'ufvk-mainnet' | 'ufvk-testnet' | 'unknown';
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 This library is a thin TypeScript wrapper around Rust WASM code:
 
@@ -226,7 +226,7 @@ This library is a thin TypeScript wrapper around Rust WASM code:
                │
                ▼
 ┌─────────────────────────────────────┐
-│   WASM Module (Rust → WASM)         │
+│   WASM Module (Rust WASM)         │
 │   - librustzcash                    │
 │   - zcash_note_encryption::batch    │
 │   - orchard/sapling domains         │
@@ -237,11 +237,11 @@ This library is a thin TypeScript wrapper around Rust WASM code:
 - `zcash_primitives` — Core Zcash primitives
 - `zcash_note_encryption` — Batch decryption
 - `orchard` — Orchard shielded pool
-- `wasm-bindgen` — Rust ↔ JavaScript bridge
+- `wasm-bindgen` — Rust JavaScript bridge
 
 ---
 
-## 🧪 Try It Out
+## Try It Out
 
 After installing, run the interactive example:
 
@@ -257,7 +257,7 @@ And decrypt the memo for you.
 
 ---
 
-## 🛠️ Development
+## Development
 
 ### Build the WASM module
 
@@ -274,7 +274,7 @@ npm run build
 
 ---
 
-## 📄 License
+## License
 
 MIT OR Apache-2.0
 
@@ -282,17 +282,17 @@ You may choose either license at your option.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 Built with:
 - [librustzcash](https://github.com/zcash/librustzcash) — Official Zcash Rust library
-- [wasm-pack](https://rustwasm.github.io/wasm-pack/) — Rust → WASM compiler
+- [wasm-pack](https://rustwasm.github.io/wasm-pack/) — Rust WASM compiler
 
 Funded by the **Gemini Hackathon 2025** bounty for privacy-preserving Zcash tooling.
 
 ---
 
-## 💝 Support This Project
+## Support This Project
 
 If you find this library useful, consider supporting development with ZEC:
 
@@ -301,14 +301,14 @@ u1fh3kwyl9hq9q907rx9j8mdy2r7gz4xh0y4yt63dxykk2856gr0238vxsegemyfu8s5a77ycq72tcnz
 ```
 
 All donations go towards:
-- 🔧 Maintaining and improving the decoder
-- 📚 Better documentation and examples
-- 🚀 New privacy-preserving features
-- ☕ Keeping the developers caffeinated
+- Maintaining and improving the decoder
+- Better documentation and examples
+- New privacy-preserving features
+- Keeping the developers caffeinated
 
 ---
 
-## 🔗 Links
+## Links
 
 - **CipherScan Explorer**: https://cipherscan.app
 - **GitHub**: https://github.com/Kenbak/cipherscan
@@ -316,4 +316,4 @@ All donations go towards:
 
 ---
 
-**Made with 🔐 for the Zcash community**
+**Made with for the Zcash community**

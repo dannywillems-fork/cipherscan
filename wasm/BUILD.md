@@ -1,6 +1,6 @@
-# 🛠️ Building the Zcash WASM Module
+# Building the Zcash WASM Module
 
-## 📋 Prerequisites
+## Prerequisites
 
 ### 1. Install Rust
 
@@ -23,7 +23,7 @@ rustup target add wasm32-unknown-unknown
 
 ---
 
-## 🔨 Build Commands
+## Build Commands
 
 ### Development Build (with debug symbols)
 
@@ -47,10 +47,10 @@ wasm-pack build --target web --release
 ```
 
 **Optimizations:**
-- ✅ Size optimization (`opt-level = "z"`)
-- ✅ Link Time Optimization (LTO)
-- ✅ Dead code elimination
-- ✅ Single codegen unit
+- Size optimization (`opt-level = "z"`)
+- Link Time Optimization (LTO)
+- Dead code elimination
+- Single codegen unit
 
 **Expected size:**
 - WASM: ~200-400 KB (gzipped: ~100-200 KB)
@@ -58,7 +58,7 @@ wasm-pack build --target web --release
 
 ---
 
-## 📦 Integration with Next.js
+## Integration with Next.js
 
 ### 1. Copy WASM files to public directory
 
@@ -100,7 +100,7 @@ const handleDecrypt = async () => {
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### Run Rust tests
 
@@ -120,7 +120,7 @@ python3 -m http.server 8000
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Error: "wasm-pack not found"
 
@@ -150,7 +150,7 @@ lto = true
 
 ---
 
-## 📊 Build Performance
+## Build Performance
 
 | Build Type | Time | WASM Size | Gzipped |
 |------------|------|-----------|---------|
@@ -159,7 +159,7 @@ lto = true
 
 ---
 
-## 🚀 Continuous Integration
+## Continuous Integration
 
 ### GitHub Actions
 
@@ -187,10 +187,10 @@ jobs:
 
 ---
 
-## 📝 Next Steps
+## Next Steps
 
 After building:
-1. ✅ Test in browser
-2. ✅ Integrate with Next.js
-3. ✅ Deploy to production
-4. ✅ Monitor bundle size
+1. Test in browser
+2. Integrate with Next.js
+3. Deploy to production
+4. Monitor bundle size

@@ -1,16 +1,16 @@
-# 🦀 Zcash WASM - Client-Side Memo Decryption
+# Zcash WASM - Client-Side Memo Decryption
 
 WebAssembly module for decrypting Zcash shielded transaction memos **entirely in the browser**.
 
-## 🎯 Features
+## Features
 
-- ✅ **100% Client-Side** - Viewing keys never leave your device
-- ✅ **Sapling Support** - Decrypt Sapling shielded memos
-- ⏳ **Orchard Support** - Coming soon
-- ✅ **Unified Viewing Keys** - Support for UFVK and Sapling ExtFVK
-- ✅ **Privacy-Preserving** - Zero server-side processing
+- **100% Client-Side** - Viewing keys never leave your device
+- **Sapling Support** - Decrypt Sapling shielded memos
+- **Orchard Support** - Coming soon
+- **Unified Viewing Keys** - Support for UFVK and Sapling ExtFVK
+- **Privacy-Preserving** - Zero server-side processing
 
-## 🚀 Building
+## Building
 
 ### Prerequisites
 
@@ -37,7 +37,7 @@ This will generate files in `pkg/`:
 - `zcash_wasm_bg.wasm` - WebAssembly binary
 - `zcash_wasm.d.ts` - TypeScript definitions
 
-## 📦 Usage in Next.js
+## Usage in Next.js
 
 ```typescript
 import init, { decrypt_memo } from '@/wasm/pkg/zcash_wasm';
@@ -50,28 +50,28 @@ const memo = decrypt_memo(txHex, viewingKey);
 console.log('Decrypted memo:', memo);
 ```
 
-## 🧪 Testing
+## Testing
 
 ```bash
 cargo test
 ```
 
-## 📊 Bundle Size
+## Bundle Size
 
 - **WASM binary:** ~200-500 KB (gzipped)
 - **JS bindings:** ~10 KB
 
-## 🔐 Security
+## Security
 
 - Viewing keys are processed entirely in the browser's memory
 - No network calls are made during decryption
 - Memory is cleared after decryption completes
 
-## 📝 License
+## License
 
 MIT
 
-## 🙏 Credits
+## Credits
 
 Built with [librustzcash](https://github.com/zcash/librustzcash) by the Zcash Foundation.
 

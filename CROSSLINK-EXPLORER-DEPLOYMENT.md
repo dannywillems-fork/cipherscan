@@ -81,7 +81,7 @@ systemctl enable nginx
 ### DNS + SSL
 
 ```bash
-# 1. Point crosslink.cipherscan.app A record → YOUR_VPS_IP in DNS provider
+# 1. Point crosslink.cipherscan.app A record YOUR_VPS_IP in DNS provider
 # 2. Wait for propagation, then:
 certbot --nginx -d crosslink.cipherscan.app
 ```

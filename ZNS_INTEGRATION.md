@@ -26,7 +26,7 @@ ZNS namespaces are per-network. Mainnet `alice` and testnet `alice` are unrelate
 
 Env vars are server-only — the SDK never runs in the browser.
 
-The SDK's own `network` field controls action-URI generation (write paths). It must stay paired with the URL choice — the `crosslink-testnet → testnet` collapse in `lib/zns.ts` does both jobs.
+The SDK's own `network` field controls action-URI generation (write paths). It must stay paired with the URL choice — the `crosslink-testnet testnet` collapse in `lib/zns.ts` does both jobs.
 
 ---
 
@@ -47,13 +47,13 @@ This mirrors the `lib/api-config.ts` pattern: one file, both scopes.
 
 `components/SearchBar.tsx` does explicit format detection on submit. The detection chain (in order):
 
-1. Address → `/address/[addr]`
-2. All-digits → `/block/[height]`
-3. 64-char hex with leading zeros → `/block/[hash]`
-4. 64-char hex → `/tx/[hash]`
-5. Curated label match → `/address/[addr]`
-6. **Matches `isValidName` → `/name/[name]`**
-7. Otherwise → no match
+1. Address `/address/[addr]`
+2. All-digits `/block/[height]`
+3. 64-char hex with leading zeros `/block/[hash]`
+4. 64-char hex `/tx/[hash]`
+5. Curated label match `/address/[addr]`
+6. **Matches `isValidName` `/name/[name]`**
+7. Otherwise no match
 
 ZNS names appear in the chain as a peer to the other format checks, not as a fallthrough. Garbage input does not route anywhere.
 

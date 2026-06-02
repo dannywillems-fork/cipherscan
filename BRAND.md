@@ -40,7 +40,7 @@ ZODL maintains the protocol. Shielded Labs does the research. We are the consume
 ## Visual Identity
 
 - Dark, minimal, atmospheric
-- Colors: White + Blue (#5B9CF6) → Cyan (#56D4C8) gradient, Warm (#E8C48D) for emphasis
+- Colors: White + Blue (#5B9CF6) Cyan (#56D4C8) gradient, Warm (#E8C48D) for emphasis
 - Typography: Inter (UI) + JetBrains Mono (technical)
 - Inspiration: Phantom, Linear, Vercel
 

@@ -1,7 +1,7 @@
 # Milestone 2 — Verification Guide
 
-**Grant:** CipherScan Zcash Block Explorer  
-**Milestone:** 2 — NEAR Intents Expansion & Cross-Chain UX ($14,700)  
+**Grant:** CipherScan Zcash Block Explorer
+**Milestone:** 2 — NEAR Intents Expansion & Cross-Chain UX ($14,700)
 **Live:** [cipherscan.app](https://cipherscan.app)
 
 ---
@@ -24,13 +24,13 @@ The script tests all 7 deliverables and prints PASS/FAIL for each.
 
 | # | Deliverable | Status | Evidence |
 |---|-------------|--------|----------|
-| 1 | TX Linking — external explorer links | ✅ | `/api/tx/:txid` returns `bridge.explorerUrl` pointing to Etherscan, Solscan, etc. |
-| 2 | TX Page Labels — BRIDGE IN/OUT badges | ✅ | Frontend renders `BRIDGE IN` or `BRIDGE OUT` badge with chain icons |
-| 3 | Address Page Integration — cross-chain activity | ✅ | `/api/crosschain/address/:address` returns swap history; address page shows Bridges tab |
-| 4 | Historical Swap Data — PostgreSQL + charts | ✅ | `/api/crosschain/history` with pagination; `/api/crosschain/trends?period=7d\|30d` with volume charts |
-| 5 | Human-readable TX explanations | ✅ | `generateTxSummary()` on all TX pages — shielded, transparent, bridge, coinbase, mixed |
-| 6 | Database optimizations — materialized views | ✅ | 5 materialized views: `mv_crosschain_summary`, `mv_crosschain_volume_24h`, `mv_crosschain_latency`, `mv_crosschain_trends`, `mv_crosschain_popular_pairs` |
-| 7 | API input validation — Zod schemas | ✅ | 10+ routes validated: txById, addressById, crosschainTrends, crosschainHistory, etc. |
+| 1 | TX Linking — external explorer links | | `/api/tx/:txid` returns `bridge.explorerUrl` pointing to Etherscan, Solscan, etc. |
+| 2 | TX Page Labels — BRIDGE IN/OUT badges | | Frontend renders `BRIDGE IN` or `BRIDGE OUT` badge with chain icons |
+| 3 | Address Page Integration — cross-chain activity | | `/api/crosschain/address/:address` returns swap history; address page shows Bridges tab |
+| 4 | Historical Swap Data — PostgreSQL + charts | | `/api/crosschain/history` with pagination; `/api/crosschain/trends?period=7d\|30d` with volume charts |
+| 5 | Human-readable TX explanations | | `generateTxSummary()` on all TX pages — shielded, transparent, bridge, coinbase, mixed |
+| 6 | Database optimizations — materialized views | | 5 materialized views: `mv_crosschain_summary`, `mv_crosschain_volume_24h`, `mv_crosschain_latency`, `mv_crosschain_trends`, `mv_crosschain_popular_pairs` |
+| 7 | API input validation — Zod schemas | | 10+ routes validated: txById, addressById, crosschainTrends, crosschainHistory, etc. |
 
 ---
 
@@ -55,19 +55,19 @@ curl -s https://api.mainnet.cipherscan.app/api/tx/TXID | jq '.bridge.explorerUrl
 ```
 
 **Supported explorers:**
-- Ethereum → etherscan.io
-- Solana → solscan.io
-- Bitcoin → mempool.space
-- NEAR → nearblocks.io
-- Arbitrum → arbiscan.io
-- Base → basescan.org
-- Polygon → polygonscan.com
-- Avalanche → snowtrace.io
-- BSC → bscscan.com
-- Optimism → optimistic.etherscan.io
-- Tron → tronscan.org
-- Dogecoin → dogechain.info
-- XRP → xrpscan.com
+- Ethereum etherscan.io
+- Solana solscan.io
+- Bitcoin mempool.space
+- NEAR nearblocks.io
+- Arbitrum arbiscan.io
+- Base basescan.org
+- Polygon polygonscan.com
+- Avalanche snowtrace.io
+- BSC bscscan.com
+- Optimism optimistic.etherscan.io
+- Tron tronscan.org
+- Dogecoin dogechain.info
+- XRP xrpscan.com
 
 **Code:** `server/api/routes/transactions.js` (explorerUrls map + bridge object)
 
@@ -170,7 +170,7 @@ curl -s "https://api.mainnet.cipherscan.app/api/crosschain/trends?period=30d" | 
 5. **Bridge TX:** "X TOKEN was bridged from CHAIN to ZEC via NEAR Intents"
 6. **Coinbase TX:** "Miner reward of X ZEC..."
 
-**Code:** `app/tx/[txid]/page.tsx` → `generateTxSummary()` function (handles all tx types)
+**Code:** `app/tx/[txid]/page.tsx` `generateTxSummary()` function (handles all tx types)
 
 ---
 
@@ -205,16 +205,16 @@ curl -s "https://api.mainnet.cipherscan.app/api/crosschain/trends?period=30d" | 
 **How to verify:**
 
 ```bash
-# Invalid txid → 400
+# Invalid txid 400
 curl -s "https://api.mainnet.cipherscan.app/api/tx/NOT-VALID" | jq '{error, details}'
 
-# Invalid address → 400
+# Invalid address 400
 curl -s "https://api.mainnet.cipherscan.app/api/address/<script>" | jq '{error, details}'
 
-# Invalid period → 400
+# Invalid period 400
 curl -s "https://api.mainnet.cipherscan.app/api/crosschain/trends?period=999years" | jq '{error, details}'
 
-# Valid request → 200
+# Valid request 200
 curl -s -o /dev/null -w "%{http_code}" "https://api.mainnet.cipherscan.app/api/tx/66c677bfb9501a99c5f85be08a69ca8a6b0c13b55cdf028d62759b09d23ef4d7"
 ```
 
