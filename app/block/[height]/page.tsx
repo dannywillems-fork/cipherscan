@@ -3,6 +3,7 @@
 import { useParams } from 'next/navigation';
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import { Search, Inbox } from 'lucide-react';
 import { Tooltip } from '@/components/Tooltip';
 import { ExportButton } from '@/components/ExportButton';
 import { formatRelativeTime, formatDateUTC } from '@/lib/utils';
@@ -289,7 +290,7 @@ export default function BlockPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <Card className="text-center">
           <CardBody className="py-16">
-            <div className="text-5xl mb-6">🔍</div>
+            <Search className="w-12 h-12 mb-6 mx-auto text-muted" />
             <h2 className="text-2xl font-bold font-mono text-primary mb-3">Block Not Found</h2>
             <p className="text-secondary mb-6">This block doesn&apos;t exist or hasn&apos;t been mined yet.</p>
             <Link href="/" className="text-cipher-cyan hover:text-cipher-green transition-colors font-mono text-sm">
@@ -661,7 +662,7 @@ export default function BlockPage() {
 
         {!data.transactions || data.transactions.length === 0 ? (
           <div className="text-center py-12">
-            <div className="text-5xl mb-4">📭</div>
+            <Inbox className="w-12 h-12 mb-4 mx-auto text-muted" />
             <p className="text-secondary">No transaction details available</p>
           </div>
         ) : (

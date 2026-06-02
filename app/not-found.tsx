@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
+import { Home, Shield, BarChart3, BookOpen } from 'lucide-react';
 
 export default function NotFound() {
   const [glitchText, setGlitchText] = useState('404');
@@ -73,28 +74,28 @@ export default function NotFound() {
               href="/"
               className="card-bg hover:border-cipher-cyan border border-transparent rounded-lg p-3 transition-all group"
             >
-              <div className="text-2xl mb-2">🏠</div>
+              <Home className="w-6 h-6 mb-2 mx-auto text-secondary group-hover:text-cipher-cyan transition-colors" />
               <div className="text-xs font-mono text-secondary group-hover:text-cipher-cyan transition-colors">Home</div>
             </Link>
             <Link
               href="/privacy"
               className="card-bg hover:border-cipher-purple border border-transparent rounded-lg p-3 transition-all group"
             >
-              <div className="text-2xl mb-2">🛡️</div>
+              <Shield className="w-6 h-6 mb-2 mx-auto text-secondary group-hover:text-cipher-purple transition-colors" />
               <div className="text-xs font-mono text-secondary group-hover:text-cipher-purple transition-colors">Privacy Stats</div>
             </Link>
             <Link
               href="/network"
               className="card-bg hover:border-cipher-green border border-transparent rounded-lg p-3 transition-all group"
             >
-              <div className="text-2xl mb-2">📊</div>
+              <BarChart3 className="w-6 h-6 mb-2 mx-auto text-secondary group-hover:text-cipher-green transition-colors" />
               <div className="text-xs font-mono text-secondary group-hover:text-cipher-green transition-colors">Network</div>
             </Link>
             <Link
               href="/docs"
               className="card-bg hover:border-cipher-yellow border border-transparent rounded-lg p-3 transition-all group"
             >
-              <div className="text-2xl mb-2">📚</div>
+              <BookOpen className="w-6 h-6 mb-2 mx-auto text-secondary group-hover:text-cipher-yellow transition-colors" />
               <div className="text-xs font-mono text-secondary group-hover:text-cipher-yellow transition-colors">API Docs</div>
             </Link>
           </div>

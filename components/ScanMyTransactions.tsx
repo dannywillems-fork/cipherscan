@@ -2,6 +2,7 @@
 
 import { useState, useRef } from 'react';
 import Link from 'next/link';
+import { Lock } from 'lucide-react';
 import { useWasmWorkerPool } from '@/hooks/useWasmWorkerPool';
 import { getApiUrl } from '@/lib/api-config';
 
@@ -590,7 +591,7 @@ export function ScanMyTransactions() {
               <option value="6h">Last 6 hours (~288 blocks)</option>
               <option value="24h">Last 24 hours (~1,152 blocks)</option>
               <option value="7d">Last 7 days (~8,064 blocks)</option>
-              <option value="birthday">Since wallet birthday 🎂</option>
+              <option value="birthday">Since wallet birthday</option>
             </select>
             <p className="text-[10px] sm:text-xs text-muted mt-2 font-mono">
               {scanPeriod === 'birthday'
@@ -860,8 +861,8 @@ export function ScanMyTransactions() {
               <span>
                 ✓ {scanResults.length} message{scanResults.length > 1 ? 's' : ''} decrypted
               </span>
-              <span className="text-cipher-green">
-                🔐 client-side
+              <span className="text-cipher-green inline-flex items-center gap-1">
+                <Lock className="w-3 h-3" /> client-side
               </span>
             </div>
           </div>
