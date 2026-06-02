@@ -18,7 +18,7 @@ jobs:
     name: PR size (<= 500 lines, warn at 300)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
       - name: Download script
@@ -32,7 +32,7 @@ jobs:
     name: Commit hygiene (titles, fixups, bodies)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
       - name: Download scripts
