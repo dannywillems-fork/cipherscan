@@ -33,6 +33,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Bump @grpc/grpc-js from 1.14.3 to 1.14.4 ([#23](https://github.com/dannywillems/cipherscan/pull/23))
 - Bump express from 4.22.2 to 5.2.1 in /server/api ([#24](https://github.com/dannywillems/cipherscan/pull/24))
 - Bump dotenv from 16.6.1 to 17.4.2 in /server/api ([#26](https://github.com/dannywillems/cipherscan/pull/26))
+- Bump @grpc/proto-loader from 0.8.0 to 0.8.1 ([#27](https://github.com/dannywillems/cipherscan/pull/27))
 ### Infrastructure
 
 - Add Dependabot covering all dependency ecosystems, one PR per update,
