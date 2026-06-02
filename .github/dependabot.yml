@@ -16,11 +16,6 @@ updates:
     labels:
       - dependencies
       - frontend
-    groups:
-      frontend-minor-patch:
-        update-types:
-          - minor
-          - patch
 
   # ----- npm: Express API backend -----
   - package-ecosystem: npm
@@ -32,11 +27,6 @@ updates:
     labels:
       - dependencies
       - backend
-    groups:
-      backend-minor-patch:
-        update-types:
-          - minor
-          - patch
 
   # ----- npm: indexer -----
   - package-ecosystem: npm
