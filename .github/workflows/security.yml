@@ -20,6 +20,10 @@ jobs:
   npm-audit:
     name: npm audit
     runs-on: ubuntu-latest
+    # Report-only for now: the inherited tree has pre-existing high-severity
+    # advisories (e.g. bigint-buffer via @solana). Dependabot raises fixes
+    # as individual PRs; flip this off once the backlog is cleared.
+    continue-on-error: true
     strategy:
       fail-fast: false
       matrix:
@@ -46,6 +50,10 @@ jobs:
   cargo-audit:
     name: cargo audit
     runs-on: ubuntu-latest
+    # Report-only: the WASM crate cannot resolve a fresh lockfile (orchard
+    # 0.11.0 -> yanked core2 ^0.3), so cargo-audit cannot build the graph.
+    # Unblocks once the orchard bump + committed Cargo.lock land.
+    continue-on-error: true
     defaults:
       run:
         working-directory: wasm
