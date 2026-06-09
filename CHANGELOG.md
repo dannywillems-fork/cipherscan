@@ -7,8 +7,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 
+### Added
+
+- Add `/api/supply/commitment-trees` endpoint reporting Sapling and Orchard
+  note commitment tree sizes, parsed from the `z_gettreestate` finalState
+  ([ff6f7fc])
+
 ### Dependencies
 
+- Bump WASM zcash crates: zcash_primitives 0.28, orchard 0.14, zcash_address
+  0.12, zcash_protocol 0.9 ([6990f40])
 - Add testnet-only Zebra internal miner (docker-compose.mining.yml) ([#53](https://github.com/dannywillems/cipherscan/pull/53))
 - Dockerize stack: Dockerfiles, compose (zebra/lightwalletd/web), hadolint, CI image builds ([#53](https://github.com/dannywillems/cipherscan/pull/53))
 - Remove swap feature and Solana integration; npm audit now clean ([#50](https://github.com/dannywillems/cipherscan/pull/50))
@@ -65,3 +73,5 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- Commit links -->
 [e3e2acd]: https://github.com/dannywillems/cipherscan/commit/e3e2acd
 [493c297]: https://github.com/dannywillems/cipherscan/commit/493c297
+[ff6f7fc]: https://github.com/dannywillems/cipherscan/commit/ff6f7fc
+[6990f40]: https://github.com/dannywillems/cipherscan/commit/6990f40
