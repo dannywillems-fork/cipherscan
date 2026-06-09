@@ -6,6 +6,7 @@
 const express = require('express');
 const router = express.Router();
 const { registerNetworkAnalyticsRoutes } = require('./network-analytics');
+const { treeSizesFromTreestate } = require('../commitment-tree');
 
 // Dependencies injected via middleware
 let pool;
@@ -523,6 +524,58 @@ router.get('/api/supply', async (req, res) => {
   } catch (error) {
     console.error('❌ [SUPPLY] Error:', error);
     res.status(500).json({ error: 'Failed to fetch supply data' });
+  }
+});
+
+/**
+ * GET /api/supply/commitment-trees
+ * Note commitment tree sizes for each shielded protocol.
+ *
+ * Returns the number of note commitments ever appended to the Sapling and
+ * Orchard trees (cumulative shielded outputs / actions). The trees are
+ * append-only, so this counts every note ever created, including spent ones;
+ * it is a proxy for cumulative shielded usage, not active users or unspent
+ * notes. This is the count companion to /api/supply (which returns value).
+ *
+ * Sizes are derived from the `finalState` field of the `z_gettreestate` RPC.
+ * A pool reports `size: null` with a `reason` when the node does not return
+ * finalState (older Zebra, or an empty pool below its activation height).
+ */
+const COMMITMENT_TREES_CACHE_KEY = 'zcash:commitment_trees';
+const COMMITMENT_TREES_CACHE_DURATION = 60;
+
+router.get('/api/supply/commitment-trees', async (req, res) => {
+  try {
+    const cached = await getFromRedisCache(COMMITMENT_TREES_CACHE_KEY);
+    if (cached) {
+      return res.json({ ...cached, cached: true });
+    }
+
+    const tip = await callZebraRPC('getbestblockhash');
+    const treestate = await callZebraRPC('z_gettreestate', [tip]);
+
+    const sizes = treeSizesFromTreestate(treestate);
+
+    const result = {
+      success: true,
+      height: treestate?.height ?? null,
+      hash: treestate?.hash ?? null,
+      trees: sizes,
+      timestamp: Date.now(),
+    };
+
+    await setInRedisCache(
+      COMMITMENT_TREES_CACHE_KEY,
+      result,
+      COMMITMENT_TREES_CACHE_DURATION
+    );
+    res.json(result);
+  } catch (error) {
+    console.error('❌ [COMMITMENT TREES] Error:', error);
+    res.status(500).json({
+      success: false,
+      error: error.message || 'Failed to fetch commitment tree sizes',
+    });
   }
 });
 
