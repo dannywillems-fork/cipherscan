@@ -36,7 +36,7 @@
     "react-dom": "^19.2.7",
     "recharts": "^3.8.1",
     "redis": "^6.0.0",
-    "tailwindcss": "^4.3.0",
+    "tailwindcss": "^4.3.1",
     "topojson-client": "^3.1.0",
     "typescript": "^6.0.3",
     "zcashname-sdk": "^0.7.2",
