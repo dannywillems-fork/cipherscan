@@ -5,7 +5,7 @@
 psycopg2-binary>=2.9.12
 
 # ML/Data Science
-numpy>=2.4.6
+numpy>=2.5.0
 scikit-learn>=1.9.0
 
 # Optional: for future enhancements
