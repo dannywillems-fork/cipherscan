@@ -16,7 +16,7 @@ console_error_panic_hook = "0.1.7"
 getrandom = { version = "0.2.17", features = ["js"] }
 hex = "0.4.3"
 # Orchard: std only, no default features (avoids the secp256k1 pull-in).
-orchard = { version = "0.14", default-features = false, features = ["std"] }
+orchard = { version = "0.15", default-features = false, features = ["std"] }
 serde = { version = "1.0.228", features = ["derive"] }
 serde_json = "1.0.150"
 subtle = "2.6.1"
