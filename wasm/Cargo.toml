@@ -26,7 +26,7 @@ zcash_address = "0.12"
 zcash_note_encryption = "0.4.1"
 # default-features = false keeps secp256k1 (pulled via bip32) out of the build.
 zcash_primitives = { version = "0.28", default-features = false }
-zcash_protocol = "0.9"
+zcash_protocol = "0.10"
 
 [dependencies.web-sys]
 version = "0.3"
